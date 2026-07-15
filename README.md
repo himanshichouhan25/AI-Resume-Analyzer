@@ -11,8 +11,6 @@
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 ![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logo=groq&logoColor=white)
 ![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
-![Stars](https://img.shields.io/github/stars/himanshichouhan25/AI-Resume-Analyzer?style=for-the-badge&color=purple)
-![Forks](https://img.shields.io/github/forks/himanshichouhan25/AI-Resume-Analyzer?style=for-the-badge&color=purple)
 
 </div>
 
@@ -160,6 +158,7 @@ GROQ_API_KEY=your_groq_api_key_here
 Get a free key at [console.groq.com](https://console.groq.com).
 
 ---
+
 
 
 ## 📋 Example Usage
